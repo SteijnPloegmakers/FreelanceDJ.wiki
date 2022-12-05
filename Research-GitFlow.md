@@ -45,5 +45,5 @@ When i look at the question, why would i use GitFlow in my projects, i would use
 * S Blackwood, D. (2022, September 2nd). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/ 
 * git-flow cheatsheet. (z.d.). https://danielkummer.github.io/git-flow-cheatsheet/ 
 * AddWeb Solution. (z.d.). Git Flow Commands & Advantages. https://www.addwebsolution.com/blog/git-flow-commands-advantages
-* Ferrohardian. (2020, February 26). Git flow: Pros and cons. Medium. Retrieved December 5, 2022, from https://medium.com/@ferrohardian/git-flow-pros-and-cons-85b398a64848  
+* Ferrohardian. (2020, February 26). Git flow: Pros and cons. Medium. https://medium.com/@ferrohardian/git-flow-pros-and-cons-85b398a64848  
   
