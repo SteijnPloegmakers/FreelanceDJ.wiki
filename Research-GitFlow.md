@@ -2,3 +2,27 @@
 ### How could i use gitflow in my projects?
 
 ## Sub Questions
+* What is GitFlow?
+* How do you use GitFlow?
+* What are the pros of GitFlow?
+* What are the cons of GitFlow?
+
+### What is GitFlow?
+Gitflow is a framework for Git, which is useful for streamlining collaboration and scaling teams in a organization. GitFlow gives you a set of rules for how to work with individual git branches and defining how they interact. It also works really well in the agile area of code reviews. With the help of a pull request, team members will automatically get notified that there is a branch ready for some quality checks. Have in mind, that when you wait to long with the merging of feature branches, it could affect the ability of teams to quickly iterate. It is worth a lot to take time to decompose the user stories and make sure that the feature branches are made up from smaller project tasks
+
+### How do you use GitFlow?
+The Gitflow strategy is made up from a couple of parts:
+* Make a develop from of the master branch.
+* Make a release branch of the develop branch.
+* Make multiple feature branches in the develop branch.
+* When a feature branch is done, merge it in the develop branch.
+* Release branches which are done will be merged in the develop branch, and the develop branch will then be merged in to the master branch.
+* When issues are found in the master branch, a hotfix branch will be made from the master branch.
+
+When you would you this, and you would like to start a feature branch in the console, while you are in the develop branch, you need to type this:
+![image](https://user-images.githubusercontent.com/90244103/205629320-64773750-6c29-44b6-b2ac-2523f8eefbdb.png)
+
+When the feature then will be done, you use the command below and after that you will make a pull request for this feature.
+![image](https://user-images.githubusercontent.com/90244103/205629916-47fb4e5b-f4d4-4008-a42c-0861b4258f29.png)
+
+
