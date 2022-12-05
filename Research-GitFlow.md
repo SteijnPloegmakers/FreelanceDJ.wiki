@@ -41,6 +41,9 @@ The only real con of GitFlow are pull requests. These will delay the development
 ## Conclusion
 When i look at the question, why would i use GitFlow in my projects, i would use it because it is a really easy way and standardised way to manage developing features, to handle releases and to manage hotfixes. If you use a lot of branches it will be a lot easier than when you do use a lot of branches in Git, and the repositories will look a lot cleaner and tidier than when you work with a lot of branches in Git. Altough, when you are working in a big team, it will delay the development pace considerable.
 
-##Bronnen
+## Bronnen
 * S Blackwood, D. (2022, September 2nd). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/ 
+* git-flow cheatsheet. (z.d.). https://danielkummer.github.io/git-flow-cheatsheet/ 
+* AddWeb Solution. (z.d.). Git Flow Commands & Advantages. https://www.addwebsolution.com/blog/git-flow-commands-advantages
+* Ferrohardian. (2020, February 26). Git flow: Pros and cons. Medium. Retrieved December 5, 2022, from https://medium.com/@ferrohardian/git-flow-pros-and-cons-85b398a64848  
   
