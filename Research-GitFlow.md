@@ -35,4 +35,9 @@ The pros of GitFlow are:
 * GitFlow keeps the repository a lot cleaner and tidier.
 
 ### What are the cons of GitFlow?
+The only real con of GitFlow are pull requests. These will delay the development pace considerable, because the developers which need to carry out the quality checks almost everytime have a own dedication to work on. This means it could take a long time before the quality checks of your code will be rated.
 
+
+## Conclusion
+When i look at the question, why would i use GitFlow in my projects, i would use it because it is a really easy way and standardised way to manage developing features, to handle releases and to manage hotfixes. If you use a lot of branches it will be a lot easier than when you do use a lot of branches in Git, and the repositories will look a lot cleaner and tidier than when you work with a lot of branches in Git. Altough, when you are working in a big team, it will delay the development pace considerable.
+  
