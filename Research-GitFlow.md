@@ -23,7 +23,7 @@ When you would you this, and you would like to start a feature branch in the con
 ![image](https://user-images.githubusercontent.com/90244103/205629320-64773750-6c29-44b6-b2ac-2523f8eefbdb.png)
 
 When the feature then will be done, you use the command below and after that you will make a pull request for this feature.
-![image](https://user-images.githubusercontent.com/90244103/205629916-47fb4e5b-f4d4-4008-a42c-0861b4258f29.png)
+![image](https://user-images.githubusercontent.com/90244103/205635112-1d240d39-f119-445a-b3a2-973311b824ec.png)
 
 
 ### What are the pros of GitFlow?
