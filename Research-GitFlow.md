@@ -1,5 +1,5 @@
 # Main Question
-### How could i use gitflow in my projects?
+### Why would i use gitflow in my projects?
 
 ## Sub Questions
 * What is GitFlow?
@@ -25,4 +25,14 @@ When you would you this, and you would like to start a feature branch in the con
 When the feature then will be done, you use the command below and after that you will make a pull request for this feature.
 ![image](https://user-images.githubusercontent.com/90244103/205629916-47fb4e5b-f4d4-4008-a42c-0861b4258f29.png)
 
+
+### What are the pros of GitFlow?
+The pros of GitFlow are:
+* Gitflow was made to manage the branching mechanism in a standardised way when you develop features, take care of releases, and while managing hotfixes.
+* Using a lot of different branches in Git is flexible, but long-term it will become very complex. With GitFlow this is much easier.
+* One single command in Gitflow will do multiple things at the time
+* Gitflow makes sure that when you are working with developers, it will speed up their process in comparison with the normal branch structure.
+* GitFlow keeps the repository a lot cleaner and tidier.
+
+### What are the cons of GitFlow?
 
