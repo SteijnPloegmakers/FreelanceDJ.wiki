@@ -1,9 +1,9 @@
 # Main Question
-### Why would i use gitflow in my projects?
+### How to use GitFlow in FreelanceDJ?
 
 ## Sub Questions
 * What is GitFlow?
-* How do you use GitFlow?
+* How to use GitFlow?
 * What are the pros of GitFlow?
 * What are the cons of GitFlow?
 
