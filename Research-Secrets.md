@@ -3,14 +3,17 @@
 
 ## Sub Questions
 * What are secrets in software development?
-* How to manage secrets in software development?
+* What are challenges when managing secrets in software development?
 
 ### What are secrets in software development?
 As the name says, secrets in applications things in the application a developer wants to keep secret, such as passwords, API Keys and digital certificates. These secrets will most of the time be used for Indentity and Acces Management (IAM). Because of that, its protection becomes an essential part of the access control, especially in cases where the application has access rights to business-critical services and systems. For developer teams, the challenge of managing application secrets is particularly relevant, because to not slow down the pace of application delivery, some developers tend to store some application secrets in the code. While this is often done for comfort, it would be a serious mistake to do so because it potentially exposes information that people can use to expand their privileges and gain unauthorized access to systems and applications. Attempting to hide application secrets in configuration files or as environment variables leaves these secrets sensitive to theft and ultimately increases risk.
 
-### How to manage secrets in software development?
+### What are challenges when managing secrets in software development?
+Managing secrets involves some difficulties, like for example:
+* **THE LACK OF VISIBILITY.** With the integration of the IT-Infrastructure to the cloud, the number of resources, applications and accounts changes constantly. Because of that the place where the secrets are stored will also change. To keep a organization secure, it is very important to know where exactly the data is stored. The lack of visibility can also cause obstacles to manage these resources, or when going trough an audit.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
+* Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
 
 
