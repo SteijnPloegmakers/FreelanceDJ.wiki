@@ -25,7 +25,11 @@ There are a lot of secret manager tools so we will have a look at a couple of th
 
 * **Spectral Secret Scanner.** Secrets management tools are amazing for keeping everyting in one place. They give development teams a clear view of the secrets which are currently used. However, you cannot rely on secret management tools alone. Secret scanning is also a critical component of a secure software development lifecycle so that you can avoid leaks that secret management tools cannot detect. Spectral Secrets Scanner is a scanning tool that alerts you to any secrets or vulnerabilities. It allows you to monitor your code and find defend against exposed API keys, tokens, credentials and high risk security misconfigurations.
  
-* **AWS Secrets Manager.** AWS understands the importance of keeping secrets safe and under control.
+* **AWS Secrets Manager.** AWS understands the importance of keeping secrets safe and under control. AWS Secrets Manager lets you rotate, manage and retrieve your secrets with ease. And if you already use software development processes within the AWS ecosystem, then AWS Secrets Manager is even easier to integrate into you workflow. Features of AWS Secret Manager includes secrets encryption, Secrets Manager API, and client-side caching libraries. IF an Amazon VPC is configured, it will also keep the traffic within the AWS network.
+
+* **Cloud KMS.** Cloud Key Management System, or Cloud KMS, is Google Cloud's version of secret management. Cloud KMS aims to centralize key management in a scalable and really fast way with a high degree of compliance, privacy and security. Features of Cloud KMS are for example, creating, rotating and destroying cryptographic keys. And there is also a option of creating an automated security policy that lets you approve or deny access to keys.
+
+* **Microsoft Azure Key Vault.** If your software runs on Azure, Microsoft has made Azure Key Vault to ensure that all your secrets are managed in one single repository. This includes keys, certificates, connectionstrings, and passwords. Similar to Cloud KMS, it can also let you create and import encryption keys into the vault for management.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
