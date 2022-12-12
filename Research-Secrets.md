@@ -29,7 +29,7 @@ There are a lot of secret manager tools so we will have a look at a couple of th
 
 * **Cloud KMS.** Cloud Key Management System, or Cloud KMS, is Google Cloud's version of secret management. Cloud KMS aims to centralize key management in a scalable and really fast way with a high degree of compliance, privacy and security. Features of Cloud KMS are for example, creating, rotating and destroying cryptographic keys. And there is also a option of creating an automated security policy that lets you approve or deny access to keys.
 
-* **Microsoft Azure Key Vault.** If your software runs on Azure, Microsoft has made Azure Key Vault to ensure that all your secrets are managed in one single repository. This includes keys, certificates, connectionstrings, and passwords. Similar to Cloud KMS, it can also let you create and import encryption keys into the vault for management.
+* **Microsoft Azure Key Vault.** If your software runs on Azure, Microsoft has made Azure Key Vault to ensure that all your secrets are managed in one single repository. This includes keys, certificates, connectionstrings, and passwords. Similar to Cloud KMS, it can also let you create and import encryption keys into the vault for management. In addition you can also automate SSL/TLS certificate renewals and rotation so that your connection always stays secure.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
