@@ -13,14 +13,17 @@ As the name says, secrets in applications things in the application a developer 
 Managing secrets involves some difficulties, like for example:
 
 * **THE LACK OF VISIBILITY.** With the integration of the IT-Infrastructure to the cloud, the number of resources, applications and accounts changes constantly. Because of that the place where the secrets are stored will also change. To keep a organization secure, it is very important to know where exactly the data is stored. The lack of visibility can also cause obstacles to manage these resources, or when going trough an audit.
+
 * **THE LACK OF MANAGEMENT POLICIES.** To meet the criteria of security regulations, and to control the phases of a secret, companies must have rules defined in their security policy, which is not always the case.
+
 * **MANUAL MANAGEMENT.** Most organizations do not use automated secret management to manage their digital credentials. Because of that, they delay the process of managing their secrets and make the storage of those secrets much more vulnerable.
 
 ### Which secret manager tools are there?
 There are a lot of secret manager tools so we will have a look at a couple of the biggest in the world.
 
-* **HashiCorp Vault.** Infrastructure is no longer static and on-promise. Almost everything nowadays has moved to the cloud
+* **HashiCorp Vault.** Infrastructure is no longer static and on-promise. Almost everything nowadays has moved to the cloud, which means more service providers and distributors.
 
+* **AWS Secrets Manager.** AWS understands the importance of keeping secrets safe and under control.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
