@@ -21,8 +21,10 @@ Managing secrets involves some difficulties, like for example:
 ### Which secret manager tools are there?
 There are a lot of secret manager tools so we will have a look at a couple of the biggest in the world.
 
-* **HashiCorp Vault.** Infrastructure is no longer static and on-promise. Almost everything nowadays has moved to the cloud, which means more service providers and distributors.
+* **HashiCorp Vault.** HashiCorp Vault lets development teams store, manage, and controll acces tokens, passwords, encryption keys, and certificates. This is achieved trough multiple acces methods such as a user-friendly interface, the console, or via an API making it easy to user for each kind of user.
 
+* **Spectral Secret Scanner.** Secrets management tools are amazing for keeping everyting in one place. They give development teams a clear view of the secrets which are currently used. However, you cannot rely on secret management tools alone. Secret scanning is also a critical component of a secure software development lifecycle so that you can avoid leaks that secret management tools cannot detect. Spectral Secrets Scanner is a scanning tool that alerts you to any secrets or vulnerabilities. It allows you to monitor your code and find defend against exposed API keys, tokens, credentials and high risk security misconfigurations.
+ 
 * **AWS Secrets Manager.** AWS understands the importance of keeping secrets safe and under control.
 
 ## Bronnen
