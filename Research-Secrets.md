@@ -10,4 +10,7 @@ As the name says, secrets in applications things in the application a developer 
 
 ### How to store secrets in software development?
 
+## Bronnen
+* https://delinea.com/what-is/application-secrets#:~:text=As%20the%20name%20implies%2C%20an,API%20keys%2C%20and%20digital%20certificates.
+
 
