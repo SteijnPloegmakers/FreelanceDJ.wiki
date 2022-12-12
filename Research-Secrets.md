@@ -34,6 +34,7 @@ There are a lot of secret manager tools so we will have a look at a couple of th
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
-* Katz, E. (2022, 27 januari). Top 9 Secret Management Tools for 2022. Spectral. https://spectralops.io/blog/top-9-secret-management-tools-for-2022/
+* Katz, E. (2022, 27 januari). Top 9 Secret Management Tools for 2022. Spectral.
+ https://spectralops.io/blog/top-9-secret-management-tools-for-2022/
 
 
