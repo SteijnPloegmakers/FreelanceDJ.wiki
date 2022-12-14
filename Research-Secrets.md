@@ -32,6 +32,8 @@ There are a lot of secret manager tools so we will have a look at a couple of th
 
 * **Microsoft Azure Key Vault.** If your software runs on Azure, Microsoft has made Azure Key Vault to ensure that all your secrets are managed in one single repository. This includes keys, certificates, connectionstrings, and passwords. Similar to Cloud KMS, it can also let you create and import encryption keys into the vault for management. In addition you can also automate SSL/TLS certificate renewals and rotation so that your connection always stays secure.
 
+### How do other open source projects deal with secrets?
+
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
