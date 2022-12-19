@@ -51,7 +51,7 @@ Open source projects each deal with some different ways of managing secrets. Dow
 * Microsoft. (z.d.). GitHub - microsoft/vscode: Visual Studio Code. GitHub. https://github.com/microsoft/vscode
 * Wikipedia-bijdragers. (2022, 26 oktober). IBM. Wikipedia. https://nl.wikipedia.org/wiki/IBM
 * International Business Machines. (z.d.). GitHub. https://github.com/IBM
-*AWS Secrets Manager Customers | Amazon Web Services. (z.d.). Amazon Web Services, Inc. https://aws.amazon.com/secrets-manager/customers/
-*HashiCorp. (z.d.). GitHub | HashiCorp Tech Partner. https://www.hashicorp.com/partners/tech/github
+* AWS Secrets Manager Customers | Amazon Web Services. (z.d.). Amazon Web Services, Inc. https://aws.amazon.com/secrets-manager/customers/
+* HashiCorp. (z.d.). GitHub | HashiCorp Tech Partner. https://www.hashicorp.com/partners/tech/github
 
 
