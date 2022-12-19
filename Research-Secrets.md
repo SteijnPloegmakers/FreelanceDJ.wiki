@@ -44,5 +44,6 @@ Big open source projects each deal with some different ways of managing secrets.
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
 * Katz, E. (2022, 27 januari). Top 9 Secret Management Tools for 2022. Spectral.
  https://spectralops.io/blog/top-9-secret-management-tools-for-2022/
+* Microsoft. (z.d.). GitHub - microsoft/vscode: Visual Studio Code. GitHub. https://github.com/microsoft/vscode
 
 
