@@ -43,6 +43,9 @@ Open source projects each deal with some different ways of managing secrets. Dow
 
 * **GitHub, Inc.** GitHub is a provider of internet hosting for software development and version control using Git. It offers the distributed version control and source code management functionality of Git, plus its own features. GitHub uses HashiCorp vault for managing their secrets and environment variables.
 
+# Conclusion
+When looking back at the question: How to deal with secrets in Software development? The answer would be that, you could store them in a config file or somewhere else inside of the application, but that would not be smart due to the availability and vulnerability of those secrets. When you publish your application on for example GitHub, other people will be able to find those secrets and misuse them. So to manage secrets in a safe way you need to use a Secrets Manager like for example AWS Secrets Manager or HashiCorp Vault. If you look at other big open source projects like Zoom or GitHub itself for example, they also use a well known secrets manager to store their secrets.
+
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
@@ -53,5 +56,4 @@ Open source projects each deal with some different ways of managing secrets. Dow
 * International Business Machines. (z.d.). GitHub. https://github.com/IBM
 * AWS Secrets Manager Customers | Amazon Web Services. (z.d.). Amazon Web Services, Inc. https://aws.amazon.com/secrets-manager/customers/
 * HashiCorp. (z.d.). GitHub | HashiCorp Tech Partner. https://www.hashicorp.com/partners/tech/github
-
 
