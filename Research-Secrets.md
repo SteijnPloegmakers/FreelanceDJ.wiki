@@ -39,6 +39,8 @@ Open source projects each deal with some different ways of managing secrets. Dow
 
 * **International Business Management (IBM).** International Business Management (IBM) is a big company that became popular with their IBM Personal Computer. Their key activities are designing and selling computer hardware, -software,- technology and services within the IT-Section. They also manage their project on GitHub, and that gave me a chance to see where they save the secrets for their GitHub Actions, which they also use GitHub secrets for.
 
+* ZOOM.**
+
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
@@ -47,5 +49,6 @@ Open source projects each deal with some different ways of managing secrets. Dow
 * Microsoft. (z.d.). GitHub - microsoft/vscode: Visual Studio Code. GitHub. https://github.com/microsoft/vscode
 * Wikipedia-bijdragers. (2022, 26 oktober). IBM. Wikipedia. https://nl.wikipedia.org/wiki/IBM
 * International Business Machines. (z.d.). GitHub. https://github.com/IBM
+*AWS Secrets Manager Customers | Amazon Web Services. (z.d.). Amazon Web Services, Inc. https://aws.amazon.com/secrets-manager/customers/
 
 
