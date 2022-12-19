@@ -39,9 +39,9 @@ Open source projects each deal with some different ways of managing secrets. Dow
 
 * **International Business Management (IBM).** International Business Management (IBM) is a big organization that became popular with their IBM Personal Computer. Their key activities are designing and selling computer hardware, -software,- technology and services within the IT-Section. They also manage their project on GitHub, and that gave me a chance to see where they save the secrets for their GitHub Actions, which they also use GitHub secrets for.
 
-* **Zoom Video Communication (Zoom).** Zoom is a big organization that helps other organizations to bring their teams together in a steady environment and help them get more things done. They have an easy, reliable cloud platform for video, voice, content sharing, and chat that runs across mobile devices, desktops, telephones, and room systems.
+* **Zoom Video Communication (Zoom).** Zoom is a big organization that helps other organizations to bring their teams together in a steady environment and help them get more things done. They have an easy, reliable cloud platform for video, voice, content sharing, and chat that runs across mobile devices, desktops, telephones, and room systems. Zoom uses AWS Secrets Manager to store their secrets used by their applications on AWS and on-premises.
 
-* **CISCO Systems.** Cisco
+* **GitHub, Inc.** GitHub is a provider of internet hosting for software development and version control using Git. It offers the distributed version control and source code management functionality of Git, plus its own features. GitHub uses HashiCorp vault for managing their secrets and environment variables.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
