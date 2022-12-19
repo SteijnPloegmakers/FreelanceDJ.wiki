@@ -37,9 +37,9 @@ Open source projects each deal with some different ways of managing secrets. Dow
 
 * **Microsoft Visual Studio Code.** Microsoft Visual Studio Code is one of the most popular IDE's in the software development world. They manage their open source project on GitHub, and because of that i could take a look on where they store their secrets which they use in their GitHub Actions. In their GitHub Actions, they use the GitHub secrets manager for their secrets. These secrets can only be changed or deleted when you are part of the contributers wihin the repository. 
 
-* **International Business Management (IBM).** International Business Management (IBM) is a big company that became popular with their IBM Personal Computer. Their key activities are designing and selling computer hardware, -software,- technology and services within the IT-Section. They also manage their project on GitHub, and that gave me a chance to see where they save the secrets for their GitHub Actions, which they also use GitHub secrets for.
+* **International Business Management (IBM).** International Business Management (IBM) is a big organization that became popular with their IBM Personal Computer. Their key activities are designing and selling computer hardware, -software,- technology and services within the IT-Section. They also manage their project on GitHub, and that gave me a chance to see where they save the secrets for their GitHub Actions, which they also use GitHub secrets for.
 
-* ZOOM.**
+* **Zoom Video Communication (Zoom).** Zoom is a big organization that helps other organizations to bring their teams together in a steady environment and help them get more things done. They have an easy, reliable cloud platform for video, voice, content sharing, and chat that runs across mobile devices, desktops, telephones, and room systems.
 
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
