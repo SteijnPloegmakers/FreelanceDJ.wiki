@@ -46,7 +46,7 @@ organizations each deal with some different ways of managing secrets. Down here 
 # Conclusion
 When looking back at the question: How to deal with secrets in Software development? The answer would be that, you could store them in a config file or somewhere else inside of the application, but that would not be smart due to the availability and vulnerability of those secrets. When you publish your application on for example GitHub, other people will be able to find those secrets and misuse them. So to manage secrets in a safe way you need to use a Secrets Manager like for example AWS Secrets Manager or HashiCorp Vault. If you look at other big open source projects like Zoom or International Business Machine (IBM) for example, they also use a well known secrets manager to store their secrets.
 
-## Bronnen
+# Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
 * Katz, E. (2022, 27 januari). Top 9 Secret Management Tools for 2022. Spectral.
