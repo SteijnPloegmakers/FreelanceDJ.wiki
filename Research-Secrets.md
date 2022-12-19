@@ -41,6 +41,8 @@ Open source projects each deal with some different ways of managing secrets. Dow
 
 * **Zoom Video Communication (Zoom).** Zoom is a big organization that helps other organizations to bring their teams together in a steady environment and help them get more things done. They have an easy, reliable cloud platform for video, voice, content sharing, and chat that runs across mobile devices, desktops, telephones, and room systems.
 
+* **CISCO Systems.** Cisco
+
 ## Bronnen
 * Blackwood, D. (2022, 2 september). What Is Gitflow and Why Should You Use It? Software Planet Group. https://softwareplanetgroup.co.uk/what-is-gitflow/
 * Team, S. B. (2022, 12 mei). How to Properly Manage Secrets in Development Projects. senhasegura. https://senhasegura.com/challenges-to-manage-secrets-in-development-projects/
@@ -50,5 +52,6 @@ Open source projects each deal with some different ways of managing secrets. Dow
 * Wikipedia-bijdragers. (2022, 26 oktober). IBM. Wikipedia. https://nl.wikipedia.org/wiki/IBM
 * International Business Machines. (z.d.). GitHub. https://github.com/IBM
 *AWS Secrets Manager Customers | Amazon Web Services. (z.d.). Amazon Web Services, Inc. https://aws.amazon.com/secrets-manager/customers/
+*HashiCorp. (z.d.). GitHub | HashiCorp Tech Partner. https://www.hashicorp.com/partners/tech/github
 
 
