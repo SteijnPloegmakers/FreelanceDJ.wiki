@@ -1,5 +1,5 @@
 # Main Question
-### Why to use GitFlow in FreelanceDJ?
+### How to use GitFlow in FreelanceDJ?
 
 ## Sub Questions
 * What is GitFlow?
