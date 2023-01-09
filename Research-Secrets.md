@@ -7,10 +7,13 @@
 * Which secret manager tools are there?
 * How do other organizations deal with secrets in software development?
 
+
 ### What are secrets in software development?
+#### Note: To answer this question i used the library strategy of the DOT-Framework.
 As the name says, secrets in applications things in the application a developer wants to keep secret, such as passwords, API Keys and digital certificates. These secrets will most of the time be used for Indentity and Acces Management (IAM). Because of that, its protection becomes an essential part of the access control, especially in cases where the application has access rights to business-critical services and systems. For developer teams, the challenge of managing application secrets is particularly relevant, because to not slow down the pace of application delivery, some developers tend to store some application secrets in the code. While this is often done for comfort, it would be a serious mistake to do so because it potentially exposes information that people can use to expand their privileges and gain unauthorized access to systems and applications. Attempting to hide application secrets in configuration files or as environment variables leaves these secrets sensitive to theft and ultimately increases risk.
 
 ### What are challenges when managing secrets in software development?
+#### Note: To answer this question i used the library strategy of the DOT-Framework.
 Managing secrets involves some difficulties, like for example:
 
 * **THE LACK OF VISIBILITY.** With the integration of the IT-Infrastructure to the cloud, the number of resources, applications and accounts changes constantly. Because of that the place where the secrets are stored will also change. To keep a organization secure, it is very important to know where exactly the data is stored. The lack of visibility can also cause obstacles to manage these resources, or when going trough an audit.
@@ -20,6 +23,7 @@ Managing secrets involves some difficulties, like for example:
 * **MANUAL MANAGEMENT.** Most organizations do not use automated secret management to manage their digital credentials. Because of that, they delay the process of managing their secrets and make the storage of those secrets much more vulnerable.
 
 ### Which secret manager tools are there?
+#### Note: To answer this question i used the library strategy of the DOT-Framework.
 There are a lot of secret manager tools so we will have a look at a couple of the biggest in the world.
 
 * **HashiCorp Vault.** HashiCorp Vault lets development teams store, manage, and controll acces tokens, passwords, encryption keys, and certificates. This is achieved trough multiple acces methods such as a user-friendly interface, the console, or via an API making it easy to user for each kind of user.
@@ -33,6 +37,7 @@ There are a lot of secret manager tools so we will have a look at a couple of th
 * **Microsoft Azure Key Vault.** If your software runs on Azure, Microsoft has made Azure Key Vault to ensure that all your secrets are managed in one single repository. This includes keys, certificates, connectionstrings, and passwords. Similar to Cloud KMS, it can also let you create and import encryption keys into the vault for management. In addition you can also automate SSL/TLS certificate renewals and rotation so that your connection always stays secure.
 
 ### How do other organizations deal with secrets in software development?
+#### Note: To answer this question i used the field strategy of the DOT-Framework.
 organizations each deal with some different ways of managing secrets. Down here you will see a couple of big organizations and some examples on how they manage secrets.
 
 * **Microsoft Visual Studio Code.** Microsoft Visual Studio Code is one of the most popular IDE's in the software development world. They manage their open source project on GitHub, and because of that i could take a look on where they store their secrets which they use in their GitHub Actions. In their GitHub Actions, they use the GitHub secrets manager for their secrets. These secrets can only be changed or deleted when you are part of the contributers wihin the repository. 
